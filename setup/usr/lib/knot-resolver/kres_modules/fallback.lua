@@ -36,7 +36,10 @@ local function do_fallback(state, req, qry)
 
 	-- Reset query flags
 	qry.flags.NO_NS_FOUND = false
-	qry.flags.TCP = false
+
+	-- Send query over TCP
+	qry.flags.TCP = true
+	req.options.TCP = true
 
 	-- Reset current forwarding
 	req.selection_context.forwarding_targets.len = 0
