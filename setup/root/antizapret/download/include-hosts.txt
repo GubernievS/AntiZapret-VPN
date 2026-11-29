@@ -1317,6 +1317,7 @@ cra.cz
 cimediacloud.com
 sony.net
 ndmdhs.com
+api.deepinfra.com
 
 # Сертификаты
 #letsencrypt.org
