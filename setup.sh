@@ -204,7 +204,7 @@ until [[ "$VPN_DNS" =~ ^[1-2]$ ]]; do
 	read -rp 'DNS choice [1-2]: ' -e -i 1 VPN_DNS
 done
 echo
-echo 'Answer "y" if selected DNS resolvers are blocked or unreachable'
+echo "Answer 'y' if selected DNS resolvers are blocked or unreachable"
 until [[ "$DNS_WARP" =~ (y|n) ]]; do
 	read -rp 'Route all DNS outbound queries via Cloudflare WARP? [y/n]: ' -e -i n DNS_WARP
 done
@@ -355,19 +355,19 @@ echo
 #	read -rp $'Include Akamai IPs in \001\e[1;32m\002AntiZapret VPN\001\e[0m\002? [y/n]: ' -e -i n AKAMAI_INCLUDE
 #done
 #echo
-read -rp 'Enter default input/output IP or press Enter to auto-detect: ' -e DEFAULT_IP
+read -rp 'Enter default in/out IP or press Enter to skip: ' -e DEFAULT_IP
 until [[ -z "$DEFAULT_IP" || -n $(getent ahostsv4 "$DEFAULT_IP") ]]; do
-	read -rp 'Enter default input/output IP or press Enter to auto-detect: ' -e DEFAULT_IP
+	read -rp 'Enter default in/out IP or press Enter to skip: ' -e DEFAULT_IP
 done
 echo
-read -rp $'Enter \001\e[1;32m\002AntiZapret VPN\001\e[0m\002 out IP or press Enter to auto-detect: ' -e ANTIZAPRET_OUT_IP
+read -rp $'Enter \001\e[1;32m\002AntiZapret VPN\001\e[0m\002 out IP or press Enter to skip: ' -e ANTIZAPRET_OUT_IP
 until [[ -z "$ANTIZAPRET_OUT_IP" || -n $(getent ahostsv4 "$ANTIZAPRET_OUT_IP") ]]; do
-	read -rp $'Enter \001\e[1;32m\002AntiZapret VPN\001\e[0m\002 out IP or press Enter to auto-detect: ' -e ANTIZAPRET_OUT_IP
+	read -rp $'Enter \001\e[1;32m\002AntiZapret VPN\001\e[0m\002 out IP or press Enter to skip: ' -e ANTIZAPRET_OUT_IP
 done
 echo
-read -rp $'Enter \001\e[1;32m\002full VPN\001\e[0m\002 out IP or press Enter to auto-detect: ' -e VPN_OUT_IP
+read -rp $'Enter \001\e[1;32m\002full VPN\001\e[0m\002 out IP or press Enter to skip: ' -e VPN_OUT_IP
 until [[ -z "$VPN_OUT_IP" || -n $(getent ahostsv4 "$VPN_OUT_IP") ]]; do
-	read -rp $'Enter \001\e[1;32m\002full VPN\001\e[0m\002 out IP or press Enter to auto-detect: ' -e VPN_OUT_IP
+	read -rp $'Enter \001\e[1;32m\002full VPN\001\e[0m\002 out IP or press Enter to skip: ' -e VPN_OUT_IP
 done
 echo
 echo 'Installation, please wait...'
