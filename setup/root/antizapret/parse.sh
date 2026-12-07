@@ -24,7 +24,7 @@ done
 echo 'Parse AntiZapret VPN files:'
 
 cd /root/antizapret
-rm -rf temp result
+rm -rf temp
 mkdir -p temp result
 source setup
 
