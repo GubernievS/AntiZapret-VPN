@@ -555,7 +555,7 @@ git clone --depth 1 https://github.com/GubernievS/AntiZapret-VPN.git /tmp/antiza
 # Сохраняем пользовательские настройки и обработчики custom*.sh
 cp /root/antizapret/config/*.txt /tmp/antizapret/setup/root/antizapret/config/ || true
 cp /root/antizapret/custom*.sh /tmp/antizapret/setup/root/antizapret/ || true
-cp /etc/knot-resolver/custom*.lua /etc/knot-resolver/renumber*.lua /tmp/antizapret/setup/etc/knot-resolver/ || true
+cp /etc/knot-resolver/*.lua /tmp/antizapret/setup/etc/knot-resolver/ || true
 
 # Восстанавливаем из бэкапа пользовательские настройки и обработчики custom*.sh, пользователей OpenVPN и WireGuard
 if [[ -e /root/backup*.tar.gz ]]; then
