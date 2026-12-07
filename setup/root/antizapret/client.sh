@@ -365,7 +365,7 @@ backup(){
 	cp /etc/wireguard/vpn.conf /root/antizapret/backup/wireguard
 	cp /etc/wireguard/key /root/antizapret/backup/wireguard
 	cp /root/antizapret/config/*.txt /root/antizapret/backup/config || true
-	cp /etc/knot-resolver/custom*.lua /etc/knot-resolver/renumber*.lua /root/antizapret/backup/knot-resolver || true
+	cp /etc/knot-resolver/*.lua /root/antizapret/backup/knot-resolver || true
 	cp /root/antizapret/custom*.sh /root/antizapret/backup/custom || true
 
 	BACKUP_FILE="/root/antizapret/backup-$DEFAULT_IP.tar.gz"
