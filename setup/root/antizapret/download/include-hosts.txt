@@ -1320,6 +1320,8 @@ ndmdhs.com
 api.deepinfra.com
 deepai.org
 offstep.com
+qualtrics.com
+ypncdn.com
 
 # Сертификаты
 #letsencrypt.org
