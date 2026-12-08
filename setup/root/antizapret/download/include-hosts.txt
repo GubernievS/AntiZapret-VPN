@@ -1322,6 +1322,8 @@ deepai.org
 offstep.com
 qualtrics.com
 ypncdn.com
+hellotalk8.com
+agora.io
 
 # Сертификаты
 #letsencrypt.org
