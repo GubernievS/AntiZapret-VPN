@@ -11,6 +11,7 @@ LimitNOFILE=infinity
 WorkingDirectory=/root/antizapret
 ExecStartPre=/root/antizapret/up.sh
 ExecStart=/root/antizapret/proxy.py
+ExecStartPost=/root/antizapret/watchdog.sh
 ExecStopPost=/root/antizapret/down.sh
 Restart=on-failure
 
