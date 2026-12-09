@@ -3,6 +3,10 @@ set -e
 export LC_ALL=C
 shopt -s nullglob
 
+###
+sed -i 's/^WARP_MTU=.*/WARP_MTU=1280/' /root/antizapret/setup
+###
+
 # Обработка ошибок
 handle_error() {
 	echo "$(lsb_release -ds) $(uname -r) $(date --iso-8601=seconds)"
