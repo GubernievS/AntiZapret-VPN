@@ -114,15 +114,16 @@ MTU=$((DEFAULT_MTU - 60))
 
 # Спрашиваем о настройках
 echo "Detected server path MTU: $DEFAULT_MTU"
-echo "Recommended OpenVPN/WireGuard/WARP path MTU is $MTU"
 echo
+echo "Recommended OpenVPN/WireGuard path MTU is $MTU"
 read -rp 'OpenVPN/WireGuard path MTU [1280-1420]: ' -e -i "$MTU" MTU
 until [[ "$MTU" =~ ^[0-9]+$ ]] && (( MTU >= 1280 && MTU <= 1420 )); do
 	read -rp 'OpenVPN/WireGuard path MTU [1280-1420]: ' -e -i "$MTU" MTU
 done
 echo
+echo "Recommended WARP path MTU is 1280"
 until [[ "$WARP_MTU" =~ ^[0-9]+$ ]] && (( WARP_MTU >= 1280 && WARP_MTU <= 1420 )); do
-	read -rp 'Cloudflare WARP path MTU [1280-1420]: ' -e -i "$MTU" WARP_MTU
+	read -rp 'Cloudflare WARP path MTU [1280-1420]: ' -e -i 1280 WARP_MTU
 done
 echo
 until [[ "$OPENVPN_UDP_ENABLE" =~ (y|n) ]]; do
