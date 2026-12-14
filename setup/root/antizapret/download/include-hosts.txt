@@ -1324,6 +1324,8 @@ qualtrics.com
 ypncdn.com
 hellotalk8.com
 agora.io
+jwplayer.com
+jwpsrv.com
 
 # Сертификаты
 #letsencrypt.org
