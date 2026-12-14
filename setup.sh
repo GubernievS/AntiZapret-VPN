@@ -717,7 +717,6 @@ if [[ "$OPENVPN_LOG" == 'y' ]]; then
 fi
 
 # Изменяем поведение Knot Resolver
-sed -i '/function policy\.PASS(state, _)/,/^end$/s/return state/return nil/' /usr/lib/knot-resolver/kres_modules/policy.lua
 sed -i -z -E 's/policy\.DENY_MSG\([^)]*kres\.extended_error\.NOTSUP[^)]*\)/policy.DENY/g' /usr/lib/knot-resolver/kres_modules/policy.lua
 
 # Загружаем и создаем списки исключений
