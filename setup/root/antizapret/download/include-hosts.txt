@@ -1326,6 +1326,8 @@ hellotalk8.com
 agora.io
 jwplayer.com
 jwpsrv.com
+avidemux.org
+auth0.com
 
 # Сертификаты
 #letsencrypt.org
