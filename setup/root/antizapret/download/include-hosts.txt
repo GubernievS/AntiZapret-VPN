@@ -1328,6 +1328,8 @@ jwplayer.com
 jwpsrv.com
 avidemux.org
 auth0.com
+starwars.com
+voltron.com
 
 # Сертификаты
 #letsencrypt.org
