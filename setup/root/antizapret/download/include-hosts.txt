@@ -1332,6 +1332,7 @@ starwars.com
 voltron.com
 promptcollections.com
 streamani.top
+lovable.app
 
 # Сертификаты
 #letsencrypt.org
