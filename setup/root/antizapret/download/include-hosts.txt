@@ -1335,6 +1335,7 @@ streamani.top
 lovable.app
 magnitude.dev
 thenorthface.com
+portingkit.com
 
 # Сертификаты
 #letsencrypt.org
