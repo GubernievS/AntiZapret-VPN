@@ -1336,6 +1336,7 @@ lovable.app
 magnitude.dev
 thenorthface.com
 portingkit.com
+vodka.build
 
 # Сертификаты
 #letsencrypt.org
