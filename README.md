@@ -97,7 +97,7 @@ bash <(wget -qO- --no-hsts --inet4-only https://raw.githubusercontent.com/Gubern
 	- Указать доменное имя для подключения к OpenVPN и WireGuard/AmneziaWG
 	- Пустить все домены через AntiZapret VPN кроме российских доменов и доменов из config/exclude-hosts.txt
 	- Добавить IP-адреса необходимые для работы: Telegram, WhatsApp и Cloudflare
-4. Дождаться перезагрузки сервера и скопировать файлы подключений (*.ovpn и *.conf) с сервера из подпапок /root/antizapret/client (например через MobaXterm, FileZilla или WinSCP)\
+4. Дождаться перезагрузки сервера и скопировать файлы подключений (*.ovpn и *.conf) с сервера из подпапок /root/antizapret/client (например через MobaXterm, FileZilla или WinSCP)
 5. Установить дополнения:
 	- [StatusOpenVPN](https://github.com/TheMurmabis/StatusOpenVPN) - статистика подключений и Telegram-бот
 	- [AdminPanelAZ](https://github.com/Kirito0098/AdminPanelAZ) - управление и конфигурация
