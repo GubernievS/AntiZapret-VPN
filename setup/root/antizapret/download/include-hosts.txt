@@ -1340,6 +1340,7 @@ vodka.build
 manganet.app
 aninet.app
 mywellness.com
+smlight.tech
 
 # Сертификаты
 #letsencrypt.org
