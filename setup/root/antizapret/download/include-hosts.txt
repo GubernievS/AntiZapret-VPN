@@ -1337,6 +1337,8 @@ magnitude.dev
 thenorthface.com
 portingkit.com
 vodka.build
+manganet.app
+aninet.app
 
 # Сертификаты
 #letsencrypt.org
